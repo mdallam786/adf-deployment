@@ -1,0 +1,9 @@
+{
+	"name": "allam-adf-dev",
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "7f246d70-5278-4b9d-a4c8-0cfac6267dcf",
+		"tenantId": "525031ec-da56-4914-a833-63e2467e5909"
+	}
+}
